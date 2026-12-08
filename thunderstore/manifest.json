@@ -1,7 +1,7 @@
 {
   "name": "EndlessSave",
   "version_number": "0.2.5",
-  "website_url": "",
+  "website_url": "https://github.com/Grmglib/white-knuckle-endless-save",
   "description": "Replicates Campaign's Save & Continue functionality for all Endless modes.",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2100"
