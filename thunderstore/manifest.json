@@ -1,0 +1,9 @@
+{
+  "name": "EndlessSave",
+  "version_number": "0.2.5",
+  "website_url": "",
+  "description": "Replicates Campaign's Save & Continue functionality for all Endless modes.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100"
+  ]
+}
