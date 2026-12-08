@@ -4,7 +4,7 @@
     <TargetFramework>netstandard2.1</TargetFramework>
     <AssemblyName>EndlessSave</AssemblyName>
     <Product>White Knuckle Endless Save</Product>
-    <Version>0.2.5</Version>
+    <Version>0.2.6</Version>
     <LangVersion>latest</LangVersion>
     <RestoreAdditionalProjectSources>
       https://api.nuget.org/v3/index.json;
